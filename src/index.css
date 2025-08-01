@@ -1,0 +1,49 @@
+/* index.css */
+
+/* 1. Import Roboto font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* 2. Reset and global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. Set base font */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+  color: #1e1e2f;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* 4. Smooth transitions for all elements */
+a,
+button,
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+/* 5. Remove default link underline */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 6. Basic button style reset */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* 7. Utility classes (optional) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

@@ -1,0 +1,163 @@
+/* Navbar.css */
+
+nav {
+  background-color: #1e1e2f;
+  padding: 15px 30px;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.navbar-logo a {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Nav links */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar-links li a:hover {
+  color: #00bcd4;
+}
+
+.navbar-links li a.active {
+  color: #00bcd4;
+  border-bottom: 2px solid #00bcd4;
+  padding-bottom: 2px;
+}
+
+/* Burger menu icon */
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  width: 25px;
+  height: 20px;
+  justify-content: space-between;
+}
+
+.burger span {
+  display: block;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animate burger icon when open */
+.burger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+
+/* Make search bar take more space */
+/* Search Bar */
+.navbar-search {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 20px;
+  max-width: 500px;
+}
+
+.navbar-search input {
+  width: 100%;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  border-right: none;
+}
+
+/* Button with rounded left and right sides */
+.navbar-search button {
+  padding: 8px 16px;
+  background-color: #00bcd4;
+  color: #fff;
+  border: 1px solid #00bcd4;
+  border-left: none;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.navbar-search button:hover {
+  background-color: #0097a7;
+}
+
+
+
+
+/* Mobile: Hide search bar or style it smaller */
+@media (max-width: 768px) {
+  .navbar-search {
+    display: none;
+  }
+}
+
+
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 65px; /* height of navbar + padding */
+    right: 0;
+    background-color: #1e1e2f;
+    width: 100%;
+    max-width: 300px;
+    height: calc(100vh - 65px);
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.2);
+    z-index: 999;
+  }
+
+  .navbar-links.active {
+    transform: translateX(0);
+  }
+
+  .navbar-links li {
+    margin: 0;
+  }
+
+  .navbar-links li a {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,32 @@
+/* About.css */
+
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #f0f2f5;
+}
+
+.about-content {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.about-content h2 {
+  color: #1e1e2f;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.about-content p {
+  font-size: 16px;
+  color: #333333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
